@@ -1,0 +1,16 @@
+/* (v0.26.66) 정책 문서 공통 서식 — 앱 안 팝업(iframe)과 웹 공개 페이지에 같이 쓴다 */
+:root { color-scheme: light; }
+html, body { overflow-x: hidden; }
+body { margin: 0; padding: 18px 18px 40px; font: 15px/1.65 -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', sans-serif; color: #24324a; background: #f4f8fd; word-break: keep-all; }
+h1 { font-size: 1.35em; margin: 0 0 0.2em; color: #1d55a8; }
+h2 { font-size: 1.05em; margin: 1.4em 0 0.4em; color: #1d55a8; }
+p, li { margin: 0.3em 0; }
+ul { padding-left: 1.2em; }
+.meta { color: #6a7a93; font-size: 0.9em; margin-bottom: 1em; }
+a { color: #1d6fd0; overflow-wrap: anywhere; }
+pre { max-width: 100%; overflow-wrap: anywhere; white-space: pre-wrap; font-size: 0.78em; background: #e8eef6; padding: 10px; border-radius: 8px; }
+.lang-switch { font-size: 0.85em; margin-bottom: 0.8em; }
+.lang-switch a { margin-right: 0.8em; }
+section[lang] { display: none; }
+section[lang].on { display: block; }
+.embed .lang-switch { display: none; }
